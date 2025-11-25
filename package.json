@@ -1,0 +1,23 @@
+{
+  "name": "coffee-manager",
+  "version": "1.0.0",
+  "description": "A different types of coffee manager",
+  "keywords": [
+    "express",
+    "coffee"
+  ],
+  "license": "ISC",
+  "author": "Harishpranav",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
